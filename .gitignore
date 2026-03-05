@@ -1,0 +1,11 @@
+# OCI config / credentials (do not commit)
+.oci/
+*.oci
+config
+*.local
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
